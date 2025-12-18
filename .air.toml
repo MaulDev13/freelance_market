@@ -1,0 +1,22 @@
+# .air.toml
+
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/main.exe ./main.go"
+  bin = "tmp/main.exe"
+  full_bin = ""
+  include_ext = ["go"]
+  exclude_dir = ["tmp", "vendor", "docs", "scripts"]
+  log = "build.log"
+  delay = 1000
+
+[log]
+  time = true
+
+[color]
+  main = "cyan"
+  watcher = "yellow"
+  build = "green"
+  runner = "magenta"

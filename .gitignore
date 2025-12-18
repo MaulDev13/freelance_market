@@ -1,0 +1,13 @@
+# Environment
+.env
+
+# Go
+/bin/
+/vendor/
+*.exe
+*.out
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
